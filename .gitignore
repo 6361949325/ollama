@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+venv/
+ENV/
+
+# Streamlit
+.streamlit/
+
+# Databases
+chroma_db/
+
+# OS
+.DS_Store
+Thumbs.db
